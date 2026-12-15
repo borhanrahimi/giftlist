@@ -1,0 +1,3 @@
+#!/bin/sh
+# Blocks commits whose message credits an AI tool. See scripts/check-ai-attribution.mjs.
+exec node "$(git rev-parse --show-toplevel)/scripts/check-ai-attribution.mjs" "$1"
